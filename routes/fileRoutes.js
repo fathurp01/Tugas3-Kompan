@@ -1,0 +1,23 @@
+const express = require('express');
+const multer = require('multer');
+
+const {
+  uploadFile,
+  getFiles,
+  deleteFile
+} = require('../controllers/fileController');
+
+const router = express.Router();
+
+const upload = multer({
+  storage: multer.memoryStorage(),
+  limits: {
+    fileSize: 50 * 1024 * 1024
+  }
+});
+
+router.post('/upload', upload.single('file'), uploadFile);
+router.get('/files', getFiles);
+router.delete('/files/:id', deleteFile);
+
+module.exports = router;

@@ -1,0 +1,26 @@
+{
+  "name": "cloud-storage-app",
+  "version": "1.0.0",
+  "description": "Mini cloud storage app with Node.js, S3, and RDS MySQL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "aws-s3",
+    "mysql",
+    "cloud-storage"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.860.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.11.3"
+  }
+}

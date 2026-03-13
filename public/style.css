@@ -1,0 +1,22 @@
+body {
+  background: #f6f8fb;
+}
+
+.search-input {
+  max-width: 320px;
+}
+
+.preview-box {
+  min-height: 300px;
+}
+
+.text-preview {
+  max-height: 75vh;
+  overflow: auto;
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
